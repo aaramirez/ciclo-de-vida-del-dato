@@ -1,0 +1,11 @@
+# Ciclo de vida y gobierno del dato: de la captura a la eliminación
+
+> Qué es un dato y por qué es un activo, las etapas de su ciclo de vida (captura, almacenamiento, uso, transformación, archivo, retención y eliminación segura), los modelos de ciclo de vida que existen, el gobierno del dato con DAMA-DMBOK, sus roles, políticas y modelos de madurez, la calidad del dato, los datos maestros, los metadatos, el catálogo y el linaje, la seguridad, la privacidad y el cumplimiento, el efecto de las arquitecturas modernas y de la inteligencia artificial sobre el ciclo, y las herramientas del mercado.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/ciclo-de-vida-del-dato/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/ciclo-de-vida-del-dato/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/ciclo-de-vida-del-dato/temario.md)
