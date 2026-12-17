@@ -9,3 +9,31 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/ciclo-de-vida-del-dato/temario.md)
+
+## Parte 1 · El dato y su recorrido
+
+- [01. El dato como activo](https://aaramirez.github.io/ciclo-de-vida-del-dato/01-el-dato-como-activo.md)
+- [02. Las etapas del ciclo](https://aaramirez.github.io/ciclo-de-vida-del-dato/02-etapas-del-ciclo.md)
+- [03. Capturar y almacenar](https://aaramirez.github.io/ciclo-de-vida-del-dato/03-capturar-y-almacenar.md)
+- [04. Usar y transformar](https://aaramirez.github.io/ciclo-de-vida-del-dato/04-usar-y-transformar.md)
+- [05. Archivo, retención y eliminación](https://aaramirez.github.io/ciclo-de-vida-del-dato/05-archivo-retencion-eliminacion.md)
+
+## Parte 2 · Gobierno del dato
+
+- [06. DAMA-DMBOK](https://aaramirez.github.io/ciclo-de-vida-del-dato/06-dama-dmbok.md)
+- [07. Roles y políticas](https://aaramirez.github.io/ciclo-de-vida-del-dato/07-roles-y-politicas.md)
+- [08. Madurez y arranque](https://aaramirez.github.io/ciclo-de-vida-del-dato/08-madurez-y-arranque.md)
+
+## Parte 3 · Calidad, datos maestros y metadatos
+
+- [09. Calidad del dato](https://aaramirez.github.io/ciclo-de-vida-del-dato/09-calidad-del-dato.md)
+- [10. Medir la calidad](https://aaramirez.github.io/ciclo-de-vida-del-dato/10-medir-la-calidad.md)
+- [11. Datos maestros](https://aaramirez.github.io/ciclo-de-vida-del-dato/11-datos-maestros.md)
+- [12. Metadatos, catálogo y linaje](https://aaramirez.github.io/ciclo-de-vida-del-dato/12-metadatos-catalogo-linaje.md)
+
+## Parte 4 · Seguridad, arquitectura, IA y herramientas
+
+- [13. Seguridad y cumplimiento](https://aaramirez.github.io/ciclo-de-vida-del-dato/13-seguridad-y-cumplimiento.md)
+- [14. Arquitecturas modernas](https://aaramirez.github.io/ciclo-de-vida-del-dato/14-arquitecturas-y-ciclo-de-vida.md)
+- [15. Datos para IA](https://aaramirez.github.io/ciclo-de-vida-del-dato/15-datos-para-ia.md)
+- [16. Tecnología del gobierno](https://aaramirez.github.io/ciclo-de-vida-del-dato/16-tecnologia-del-gobierno.md)

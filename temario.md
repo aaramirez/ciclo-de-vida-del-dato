@@ -8,7 +8,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 # Tabla de contenido
 
-*Los 16 capítulos con sus secciones, sus laboratorios y sus prácticas. Está en revisión: todavía puede cambiar.*
+*Los 16 capítulos con sus secciones, sus laboratorios y sus prácticas.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/ciclo-de-vida-del-dato/temario.html.
 
@@ -56,6 +56,10 @@ El recorrido completo de un dato en siete etapas y una comparación honesta de l
 - El viaje de un pedido: arrastra un dato por las siete etapas y mira qué sistema, qué área y qué riesgo corresponde a cada una
 - Cuatro modelos, un mismo dato: elige un modelo (DAMA, DCC, DataONE, USGS) y mira cómo reparte las mismas etapas y cuáles no tiene
 
+**Prácticas**
+
+- Compara en sus páginas públicas los ciclos del DCC, el USGS y DataONE. Qué observar: qué etapas comparten, cuál trae la eliminación y cuál no
+
 **La idea clave:** Todos los modelos de ciclo de vida describen lo mismo con distinto énfasis: el dato nace, se usa, se cambia y debe poder morir.
 
 ### 03. Creación y almacenamiento: lo que se decide cuando el dato nace
@@ -78,6 +82,7 @@ Por qué la mayoría de los problemas de datos se originan en la captura, y cóm
 **Prácticas**
 
 - Corre `python -m cvd captura --sin-validar` y luego `--validar` sobre las 100 altas de ejemplo. Qué observar: qué campos concentran los errores y cuáles se habrían evitado en el origen
+- Lee cómo definen RPO y RTO el glosario del NIST y la guía pública de recuperación ante desastres de AWS. Qué observar: por qué los dos son objetivos y no mediciones
 
 **La idea clave:** Corregir un dato en el origen cuesta centavos; corregirlo cuando ya está en cinco sistemas cuesta una auditoría.
 
@@ -97,6 +102,11 @@ Cómo se comparten y se transforman los datos sin perder su significado, y por q
 
 - Teléfono descompuesto: haz que un dato pase por cinco transformaciones y mira en qué paso cambia su significado y cuánto se desvía la cifra final
 - ¿Se puede compartir?: elige un dato, un destino (otra área, un proveedor, un regulador) y un propósito, y mira qué condiciones exige
+
+**Prácticas**
+
+- Lee el estándar abierto de contratos de datos ODCS. Qué observar: qué partes del contrato de «clientes activos» aparecen en él
+- Corre `python -m cvd perfil clientes-ejemplo.csv` y mira la columna región. Qué observar: qué transformación pendiente explica sus siete valores
 
 **La idea clave:** Cada transformación y cada copia deben dejar rastro: un dato que viaja sin su historia pierde su significado.
 
@@ -147,6 +157,7 @@ Qué es el gobierno del dato, en qué se distingue de la gestión del dato y có
 **Prácticas**
 
 - Abre el sitio público de DAMA International y la página del DMBOK. Qué observar: cuáles son las áreas de conocimiento y cuál de ellas se parece más a un problema de tu área
+- Compara la ficha pública de ISO/IEC 38505-1 con la descripción del modelo DCAM. Qué observar: qué tiene cada uno que la rueda de DAMA no tiene
 
 **La idea clave:** El gobierno del dato no es un proyecto de tecnología: es acordar quién decide qué sobre cada dato.
 
@@ -165,7 +176,7 @@ Quién responde por cada dato, cómo se organiza un comité de gobierno y cómo 
 
 **Laboratorios**
 
-- Asigna los roles: arrastra a Valeria, Sebastián, Tomás, Paula y Gabriela a los papeles de dueño, custodio y steward de cada dominio y mira qué conflictos aparecen
+- Asigna los roles: arrastra a Valeria, Sebastián, Tomás, Marcela, Ricardo y Gabriela a los papeles de dueño, custodio y steward de cada dominio y mira qué conflictos aparecen
 - Redactor de políticas: elige un tema (acceso, calidad, retención), completa los campos de la plantilla y mira si el documento es política, estándar o procedimiento
 
 **Prácticas**
@@ -190,6 +201,10 @@ Cómo se mide en qué punto está una empresa, qué modelos de madurez existen y
 
 - Autoevaluación: responde doce preguntas sobre un dominio de datos y mira tu nivel de madurez y el radar por dimensión
 - Hoja de ruta: arrastra iniciativas a los trimestres y mira el beneficio y el esfuerzo acumulado; el laboratorio avisa si empiezas por una apuesta larga sin patrocinio
+
+**Prácticas**
+
+- Mira cómo describen hoy DCAM el EDM y el CMMI su propio sitio. Qué observar: qué modelos siguen vigentes y cuáles ya no se publican
 
 **La idea clave:** Se gobierna primero lo que duele y se mide lo que se logra: la madurez es un camino, no un título.
 
@@ -305,7 +320,7 @@ Cómo se clasifican los datos según su sensibilidad, qué controles les corresp
 - Los sobres de la oficina: público, interno, confidencial y secreto
 - Esquemas de clasificación: niveles, etiquetas y quién clasifica; datos personales y datos sensibles
 - Controles por nivel: acceso por rol y mínimo privilegio, cifrado, enmascaramiento y seudonimización (a fondo en «Protección de datos»)
-- Las leyes de datos personales de la región, en forma general: LGPD de Brasil, la Ley 25.326 de Argentina, la Ley 1581 de Colombia, la LFPDPPP de México, la Ley 29733 de Perú y la Ley 18.331 de Uruguay
+- Las leyes de datos personales de la región, en forma general: LGPD de Brasil, la Ley 25.326 de Argentina, la Ley 1581 de Colombia, la LFPDPPP de México, la Ley 29733 de Perú, la Ley 18.331 de Uruguay y la Ley 21.719 de Chile
 - Qué piden casi todas: finalidad, consentimiento o base legal, derechos de las personas, seguridad y notificación de incidentes
 - Retención legal y tributaria: los plazos de conservación de facturas, contratos y nómina varían por país y se consultan con el área jurídica
 - Del cumplimiento al gobierno: registro de tratamientos, evaluaciones de impacto y auditoría
@@ -319,6 +334,7 @@ Cómo se clasifican los datos según su sensibilidad, qué controles les corresp
 **Prácticas**
 
 - Corre `python -m cvd clasificar clientes-ejemplo.csv`. Qué observar: qué columnas detecta como datos personales, cuáles se le escapan y qué control aplicarías a cada una
+- Lee el artículo de seguridad y el de incidentes de la ley de datos personales de tu país. Qué observar: a quién hay que avisar y si fija un plazo
 
 **La idea clave:** Cada dato tiene un nivel de sensibilidad y un plazo de vida: la clasificación decide cómo se protege y la ley decide cuánto se guarda.
 
@@ -338,6 +354,11 @@ Qué cambia en el gobierno cuando los datos viven en un data warehouse, un lakeh
 
 - Tres arquitecturas, tres gobiernos: elige una arquitectura y mira quién responde por la calidad, el catálogo y la retención de un conjunto de datos de ventas
 - Ficha de un producto de datos: completa dueño, definición, calidad prometida y plazo de actualización de «ventas diarias» y mira si cumple como producto
+
+**Prácticas**
+
+- Corre `python -m cvd calidad --tablero`. Qué observar: qué dominios podrían publicar hoy un producto de datos con calidad prometida
+- Lee los cuatro principios de la malla de datos en el artículo de Zhamak Dehghani. Qué observar: cuál ya existe en tu empresa y cuál faltaría
 
 **La idea clave:** La arquitectura cambia dónde viven los datos, pero no quién responde por ellos: el gobierno se diseña junto con la plataforma.
 
